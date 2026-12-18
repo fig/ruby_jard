@@ -1,6 +1,7 @@
 # Changelog
 ## [Unreleased]
-Ruby 4.0 compatibility.
+Ruby 4.0 and 4.1 compatibility.
+- Support Ruby 4.1: bump `byebug` to `~> 13.0`, raise Ruby upper bound to `< 4.2.0`, and explicitly `require 'readline'` (no longer loaded by byebug 13)
 - Add gems `readline` and `irb` to gemspec. Ruby 4.0 no longer ships them, and byebug requires both
 - Fix every control command (`next`, `step`, `continue`, ...) hanging on Ruby 4.0 because `IO#ready?` was removed
 - Fix backtrace method labels repeating the class name on Ruby 3.4+ (`sort (Sorter#sort)`)

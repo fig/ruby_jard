@@ -29,7 +29,7 @@ jobs:
         path: 'tmux'
         ref: '3.1b'
     - name: Install dependencies for tmux
-      run: sudo apt install -y libevent-dev
+      run: sudo apt-get update && sudo apt-get install -y libevent-dev
     - name: Install tmux
       run: cd tmux && sh autogen.sh && ./configure && make && sudo make install
     - name: Tmux version
