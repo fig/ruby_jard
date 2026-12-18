@@ -13,7 +13,7 @@ Gem::Specification.new do |spec|
                         editors.'
   spec.homepage      = 'https://github.com/nguyenquangminh0711/ruby_jard'
   spec.license       = 'MIT'
-  spec.required_ruby_version = Gem::Requirement.new('>= 3.2.0', '< 4.1.0')
+  spec.required_ruby_version = Gem::Requirement.new('>= 3.2.0', '< 4.2.0')
 
   spec.metadata['allowed_push_host'] = 'https://rubygems.org'
 
@@ -34,7 +34,7 @@ Gem::Specification.new do |spec|
 
   spec.add_runtime_dependency 'benchmark', '~> 0.5.0'
   spec.add_runtime_dependency 'bigdecimal', '~> 3.2', '>= 3.2.3'
-  spec.add_runtime_dependency 'byebug', '~> 12.0'
+  spec.add_runtime_dependency 'byebug', '~> 13.0'
   spec.add_runtime_dependency 'irb', '~> 1.15'
   spec.add_runtime_dependency 'mutex_m', '~> 0.3.0'
   spec.add_runtime_dependency 'ostruct', '~> 0.6.3'

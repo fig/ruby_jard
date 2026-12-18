@@ -1,6 +1,7 @@
 # frozen_string_literal: true
 
 require 'pry'
+require 'readline'
 require 'byebug/core'
 require 'byebug/attacher'
 require 'forwardable'
